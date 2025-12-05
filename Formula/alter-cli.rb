@@ -1,13 +1,13 @@
 class AlterCli < Formula
   desc "CLI tool for blockchain address classification and analysis"
   homepage "https://github.com/VISIALIS/alter"
-  version "1.0.28" # Updated automatically by CD
+  version "1.0.29" # Updated automatically by CD
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/VISIALIS/homebrew-alter/releases/download/v1.0.28/alter-cli-macos-arm64.tar.gz"
-      sha256 "cb036acb48216004348fddc012fb050c3993121d4f6aa0149423ad33a37b0ff1" # Updated automatically by CD
+      url "https://github.com/VISIALIS/homebrew-alter/releases/download/v1.0.29/alter-cli-macos-arm64.tar.gz"
+      sha256 "4adc474e5d0dd4b13aae62fc29e8abc3bfcfff34b479d7f9f9ecd7146079536f" # Updated automatically by CD
     end
   end
 
