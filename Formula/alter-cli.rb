@@ -1,17 +1,17 @@
 class AlterCli < Formula
   desc "CLI tool for multi-chain EVM address classification"
   homepage "https://github.com/VISIALIS/alter"
-  version "2.0.4"
+  version "2.0.5"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.0.4/alter-cli-macos-arm64.tar.gz"
-      sha256 "67c02c15c5c566e684565770ce6de340acfa788eb2a04172c196434450870717"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.0.5/alter-cli-macos-arm64.tar.gz"
+      sha256 "cd3fbae58736c163c6598be9b354cb31f8c71f44bead88fb16b7f2fde6fab06e"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.0.4/alter-cli-macos-x64.tar.gz"
-      sha256 "b101b36bebd6a5ecda4aff4f93fcc6de5948324c1fb35ac8231054d5a7cd60b3"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.0.5/alter-cli-macos-x64.tar.gz"
+      sha256 "b70401c213da7b9c290d1657eafd33619fbe430e62b3df15267732fcda3c828c"
     end
   end
 
