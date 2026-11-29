@@ -1,17 +1,17 @@
 class AlterMcp < Formula
   desc "MCP server for Claude Desktop/Code - multi-chain EVM address classification"
   homepage "https://github.com/VISIALIS/alter"
-  version "2.0.5"
+  version "2.1.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.0.5/alter-mcp-macos-arm64.tar.gz"
-      sha256 "67f6b12fb3065a0ac61e3b063167ef14179513ac6f8ff89206186fde6da56fd3"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.1.0/alter-mcp-macos-arm64.tar.gz"
+      sha256 "a760d25f81e7ce37988239f02674ab4763d16b0182a98db0d18e64329c5b3bcb"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.0.5/alter-mcp-macos-x64.tar.gz"
-      sha256 "9db5a2260820f2db5e53374cae2c0a9641145caa5086e77deb3993c9d87e47a1"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.1.0/alter-mcp-macos-x64.tar.gz"
+      sha256 "9c052814d22de150792c9ed6f5132bc1ca5ac0109ee17693f09f1addd2043917"
     end
   end
 
