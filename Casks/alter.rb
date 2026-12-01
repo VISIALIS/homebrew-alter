@@ -1,8 +1,8 @@
 cask "alter" do
-  version "2.1.1"
-  sha256 "50d6c11b1bc35506311456d72470c7368856e6950b031b948220f98f07b0f2eb"
+  version "2.1.2"
+  sha256 "f4a9237d47bb1605e7b5245f859f717980b9c432e3b067026edb89e83ce3a62e"
 
-  url "https://github.com/VISIALIS/alter/releases/download/v2.1.1/Alter-2.1.1-macOS-Notarized.dmg"
+  url "https://github.com/VISIALIS/alter/releases/download/v2.1.2/Alter-2.1.2-macOS-Notarized.dmg"
   name "Alter"
   desc "Multi-chain EVM address classification desktop app"
   homepage "https://github.com/VISIALIS/alter"
