@@ -11,10 +11,10 @@ cask "alter" do
 
   app "Alter.app"
 
-  # #1472 : reçu de provenance lié à l'instance installée. Il est écrit
-  # sur l'artefact extrait avant tout déplacement ; une app déjà
-  # présente (--adopt) n'est jamais marquée. L'identité du fichier
-  # distingue cette installation d'une copie du même DMG.
+  # Reçu de provenance lié à l'instance installée. Il est écrit sur
+  # l'artefact extrait avant tout déplacement ; une app déjà présente
+  # (--adopt) n'est jamais marquée. L'identité du fichier distingue
+  # cette installation d'une copie du même DMG.
   preflight do
     require "digest"
     require "json"
