@@ -4,33 +4,25 @@ class AlterMcp < Formula
   version "2.2.0"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/VISIALIS/alter/releases/download/v2.2.0"
-    sha256                               arm64_tahoe:   "9af64edc0592f7c2e84dac801e13f2538712456c04385e18ddf003261bd2472b"
-    sha256                               arm64_sequoia: "04a6bcc303556fbd7024d18fc4ce083f990c9eeb0cd5af0d796531809830fb17"
-    sha256 cellar: :any_skip_relocation, tahoe:         "2189f6b80f9aeabcd51271d5d55a9839e3e60d2a592a3dcff2d5411d5caad31f"
-    sha256 cellar: :any_skip_relocation, sequoia:       "35bc7d5cda4da8f0eb6750eeb21eb7449733425f6029b4f29f512da136474b1b"
-  end
-
   on_macos do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-macos-arm64.tar.gz"
-      sha256 "4cb1eef1cae58a231e98d6222c557fd5701e0c40502a6f840c0ccdbf3b46cc23"
+      sha256 "c8bc75d271ff4b311fd33f085e2171c15b06f02f28a102fdd9ad7ac6069257a8"
     end
     on_intel do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-macos-x64.tar.gz"
-      sha256 "71957f72ce3b19f5d388ceae738c4a8a5c4bea38cc29dd53d5d331ad3a1982d6"
+      sha256 "6a92365c3754d8855f0016251da3c37250928dc134bbb4ed3adf6f3629f46359"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-linux-arm64.tar.gz"
-      sha256 "1f1b618a6968263e3b350cfac216d14dbd9df38c11a99fb9d276538d940292df"
+      sha256 "e959970946515e8eda3a5732ae1f5d13c4d315fed4e522132d3e1ff42dd1ff07"
     end
     on_intel do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-linux-x64.tar.gz"
-      sha256 "ec1dda1660b38a9798d9f91b1a4b6a2dec163198bdcab6d7a06ca91d5ca70c2c"
+      sha256 "ed090fbc4eedb4fa9a20faa1f1bcb9dcf76b66b6601240cd4a13f8918d2600e9"
     end
   end
 

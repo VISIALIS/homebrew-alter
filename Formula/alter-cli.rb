@@ -4,33 +4,25 @@ class AlterCli < Formula
   version "2.2.0"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/VISIALIS/alter/releases/download/v2.2.0"
-    sha256                               arm64_tahoe:   "f8cc6441fef204caeca7024f6582ed10baaa2d8123324dd6e0249b9d0223725c"
-    sha256                               arm64_sequoia: "7b0dbb8a634fcce85222297e463351a0308a2fabcb3f60d9bdc285e653b6724d"
-    sha256 cellar: :any_skip_relocation, tahoe:         "715c8fc6c89158dba091c1d9fffc98854f0a33714fae3075308ffba688811765"
-    sha256 cellar: :any_skip_relocation, sequoia:       "aaa59a6b30a796b355c8bb87aeff1a8f98d5b1fa9b25864dfe5183774b6e5878"
-  end
-
   on_macos do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-macos-arm64.tar.gz"
-      sha256 "192bf46808a4599a136f10a5dfaf2725327b7827a220ba121702c50c585fcd43"
+      sha256 "ae8667e4d5dce337ea7b45cdce4ea80cc83d67c0da5b68a7e10a3a5ce59e5d0a"
     end
     on_intel do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-macos-x64.tar.gz"
-      sha256 "367cb7f258e8ebe37c1cf9376daaac0a33b53a62b0dd6a43dd4aaf7f8ddf7ccf"
+      sha256 "6c25fea275075132146e5cc75b53885793d438242245ec30872aad7fd9764480"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-linux-arm64.tar.gz"
-      sha256 "22e72d949479652c3e45be73f5c6c811c3b6ef893e8af646575fd8a2af55f7dc"
+      sha256 "cbeaf0a5021586300a70f7cc0f155d537557af3e5987209c8e54225d11ed464c"
     end
     on_intel do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-linux-x64.tar.gz"
-      sha256 "9bb6e117b64799dba0f9b086e3629f43b8d117004b37bfced37d212de5bdbe3c"
+      sha256 "5c04a7d44181e2982ed9d14543f5a9c5e0cb398ff118d849675b18ee73795b0b"
     end
   end
 
