@@ -4,6 +4,14 @@ class AlterMcp < Formula
   version "2.2.0"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/VISIALIS/alter/releases/download/v2.2.0"
+    sha256                               arm64_tahoe:   "9af64edc0592f7c2e84dac801e13f2538712456c04385e18ddf003261bd2472b"
+    sha256                               arm64_sequoia: "04a6bcc303556fbd7024d18fc4ce083f990c9eeb0cd5af0d796531809830fb17"
+    sha256 cellar: :any_skip_relocation, tahoe:         "2189f6b80f9aeabcd51271d5d55a9839e3e60d2a592a3dcff2d5411d5caad31f"
+    sha256 cellar: :any_skip_relocation, sequoia:       "35bc7d5cda4da8f0eb6750eeb21eb7449733425f6029b4f29f512da136474b1b"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-mcp-macos-arm64.tar.gz"
