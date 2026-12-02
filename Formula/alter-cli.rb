@@ -7,22 +7,22 @@ class AlterCli < Formula
   on_macos do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-macos-arm64.tar.gz"
-      sha256 "dd8604c1dab8463b98b185cc89acbc28d66d62dac0403332d7c095d32c9f3097"
+      sha256 "0abe68fe54df213698b23bf2e362dedd106c648545440367825e703f8cac5ad1"
     end
     on_intel do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-macos-x64.tar.gz"
-      sha256 "da6eb8b335420089985e5bb8b32c780f8164aa39baa3fa5d71daadd5848696fa"
+      sha256 "6bc0da6fcbec8419522b9aae4bd86717ed6f274824aca285b65a14c34e683800"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-linux-arm64.tar.gz"
-      sha256 "e7c12df2d8accb58ddb914885eb41b91fc862b8118e603bd3ed9ec337a49a9a8"
+      sha256 "bccb1dc5c640dda41cfa00eb0084b209a3096a5280953d36be45467319fbbfae"
     end
     on_intel do
       url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/alter-cli-linux-x64.tar.gz"
-      sha256 "d189a8b113883ce2abf19dc5fd5d2d004e5d1ee23d21b3a2cffc7cf33f31176a"
+      sha256 "dd68de6a0f4652157b7c58a035c171aaa72fe693d2da9e7fc0f5c3c65530cefe"
     end
   end
 
