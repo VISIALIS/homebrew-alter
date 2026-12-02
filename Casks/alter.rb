@@ -2,7 +2,7 @@ cask "alter" do
   version "2.2.0"
   sha256 "767f70b822f8f25209c7f9c31ae585697506d92684700e157e4ea280657a8995"
 
-  url "https://github.com/VISIALIS/alter/releases/download/v2.2.0/Alter-2.2.0-macOS-Notarized.dmg"
+  url "https://github.com/VISIALIS/alter/releases/download/v#{version}/Alter-#{version}-macOS-Notarized.dmg"
   name "Alter"
   desc "Multi-chain EVM address classification desktop app"
   homepage "https://github.com/VISIALIS/alter"
@@ -11,10 +11,23 @@ cask "alter" do
 
   app "Alter.app"
 
-  # Reçu de provenance lié à l'instance installée. Il est écrit sur
-  # l'artefact extrait avant tout déplacement ; une app déjà présente
-  # (--adopt) n'est jamais marquée. L'identité du fichier distingue
-  # cette installation d'une copie du même DMG.
+  # Reçu de provenance lié à l'instance installée. Il est écrit
+  # sur l'artefact extrait avant tout déplacement ; une app déjà
+  # présente (--adopt) n'est jamais marquée. L'identité du fichier
+  # distingue cette installation d'une copie du même DMG.
+  #
+  # `preflight` est déprécié en faveur de `preflight_steps`, mais la
+  # migration est impossible ici, mesurée le 2026-12-02 sur Homebrew
+  # 7.0.18 : (1) `preflight_steps` ne liste que des étapes déclaratives
+  # (mkdir_p, move, run…) sans accès à l'inode ni calcul de SHA-256 ;
+  # (2) passer le dossier extrait à `run` échoue, `chdir: :staged_path`
+  # n'est pas résolu et le `cwd` d'une étape est un répertoire
+  # temporaire sans `Alter.app` (sonde : `/private/tmp/s-…`) ;
+  # (3) une directive `# rubocop:disable` est elle-même refusée par
+  # `Style/DisableCopsWithinSourceCodeDirective`. Le contrôle
+  # `brew style` signale donc cette seule exception, sans bloquer le
+  # CD ; dette consignée pour une issue dédiée. Ne pas « corriger » en
+  # remplaçant `preflight` par `preflight_steps` : le reçu disparaît.
   preflight do
     require "digest"
     require "json"
