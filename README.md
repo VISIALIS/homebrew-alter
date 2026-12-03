@@ -114,6 +114,51 @@ Windows binaries are direct downloads (no Homebrew on Windows).
 brew update && brew upgrade
 ```
 
+## Repairing a tap cloned before December 2026
+
+The history of this tap was rewritten. A tap cloned before the rewrite cannot
+fast-forward: `brew update` stops on a rebase with conflicts in
+`Formula/alter-cli.rb`, `Formula/alter-mcp.rb` and `README.md`, and the
+formulas then fail to load (`syntax errors found`).
+
+The steps below realign your local tap on the published history without
+uninstalling anything. Run them in a terminal; the block stops at the first
+failure and leaves the tap untouched from that point.
+
+```sh
+(
+  set -e
+  T="$(brew --repository visialis/alter)"
+  G="$(git -C "$T" rev-parse --absolute-git-dir)"
+  # 1. Abort an interrupted rebase, only if one is in progress.
+  if [ -d "$G/rebase-merge" ] || [ -d "$G/rebase-apply" ]; then
+    git -C "$T" rebase --abort
+  fi
+  # 2. Stop if the tap has local changes.
+  if [ -n "$(git -C "$T" status --porcelain)" ]; then
+    echo "Stopped: $T has local changes. Nothing was modified." >&2
+    exit 1
+  fi
+  # 3. Back up the tap outside Homebrew's Taps directory.
+  B="$(brew --cache)/homebrew-alter-backup-$(date +%Y%m%d%H%M%S)"
+  cp -R "$T" "$B"
+  echo "Backup: $B"
+  # 4. Realign on the published history.
+  git -C "$T" fetch origin
+  git -C "$T" reset --keep origin/main
+)
+```
+
+Then update Homebrew and upgrade what you installed:
+
+```sh
+brew update
+brew upgrade alter-cli alter-mcp   # keep only the formulas you installed
+brew upgrade --cask alter          # macOS, if you installed the desktop app
+```
+
+Do not use `brew untap --force`: it is not needed.
+
 ## Uninstall
 
 ```bash
