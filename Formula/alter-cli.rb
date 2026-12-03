@@ -3,6 +3,14 @@ class AlterCli < Formula
   homepage "https://github.com/VISIALIS/alter"
   license "MIT"
 
+  bottle do
+    root_url "https://github.com/VISIALIS/alter/releases/download/v2.4.0"
+    sha256                               arm64_tahoe:   "0bd88b9d97306d0ea845891c9ef64f3fa31db155bcbad7b39c35348563bd0390"
+    sha256                               arm64_sequoia: "234cf1cd6eb57a731203793d76063fb7389cadffdb4530c163f59a8bcd97262b"
+    sha256 cellar: :any_skip_relocation, tahoe:         "76bb80dd0d07da227c77d5d2a7e4e6eff60ed7c90f8fcf63d915bcdc8ff8a00d"
+    sha256 cellar: :any_skip_relocation, sequoia:       "5f20a12d460362ee9a7a89242d128c5777f2d166e4dad38846718a5d4a51507f"
+  end
+
   on_macos do
     on_arm do
       url "https://github.com/VISIALIS/alter/releases/download/v2.4.0/alter-cli-macos-arm64.tar.gz"
