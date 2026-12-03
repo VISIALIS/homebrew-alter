@@ -1,36 +1,27 @@
 class AlterCli < Formula
   desc "CLI tool for multi-chain EVM address classification"
   homepage "https://github.com/VISIALIS/alter"
-  version "2.2.2"
   license "MIT"
-
-  bottle do
-    root_url "https://github.com/VISIALIS/alter/releases/download/v2.2.2"
-    sha256                               arm64_tahoe:   "7fd202f6086cd0c9c553a924beab1fec96d2c923552b02fb97885b4656829fe6"
-    sha256                               arm64_sequoia: "7baa197fbd87c0beea852170e160fa49556e592d1f8d64ea815813af7fd943e5"
-    sha256 cellar: :any_skip_relocation, tahoe:         "2f2389543eedef6139907eff0361fa52ddf179359677f0c59dfa1059c8550cbb"
-    sha256 cellar: :any_skip_relocation, sequoia:       "78281092b3bb49bc9abad62d25c208920350f8dcedb6bc0e406f8c0ac46ea482"
-  end
 
   on_macos do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.2.2/alter-cli-macos-arm64.tar.gz"
-      sha256 "9efadaf25f22cde6eb6576858964317060fe5afa9aab36ea63b33ef7f926720e"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.3.0/alter-cli-macos-arm64.tar.gz"
+      sha256 "3cb60e28acd01b559559fd44b1bc8c8192d3f6e72806ed8e7e71360dfde99550"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.2.2/alter-cli-macos-x64.tar.gz"
-      sha256 "c3c63a8a9839c3e9cbb677d5c8a02f94caf28f44302aefa965e1491fe12514a9"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.3.0/alter-cli-macos-x64.tar.gz"
+      sha256 "2b6c3f3767737e3e1823d8f764557cffd4448d5c82e7dc01ce0caa5f012be336"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.2.2/alter-cli-linux-arm64.tar.gz"
-      sha256 "93bff02a6f84df93bd3554891722bc2571462295edd400682372896caa55b943"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.3.0/alter-cli-linux-arm64.tar.gz"
+      sha256 "7125a1b43b6ae36f5483ef5f7d0335fd836f343e1c85170c521ffe082af64606"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.2.2/alter-cli-linux-x64.tar.gz"
-      sha256 "daf918c23a0297cb9a0006f682b8563a52157fdc2f3eee84c3ce99118c362b70"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.3.0/alter-cli-linux-x64.tar.gz"
+      sha256 "90f89e82ed78b2ec7242310c02e555d37eea8ce2b472916b2b8885983539de16"
     end
   end
 
