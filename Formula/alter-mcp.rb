@@ -3,33 +3,25 @@ class AlterMcp < Formula
   homepage "https://github.com/VISIALIS/alter"
   license "MIT"
 
-  bottle do
-    root_url "https://github.com/VISIALIS/alter/releases/download/v2.4.2"
-    sha256                               arm64_tahoe:   "1a9f3337485d174799aed2691ef69c9e949f84a0b585fd70baa0c383b3797803"
-    sha256                               arm64_sequoia: "ed9f8cee0e39ba2b692043489168becc61964d4dc86be870ecf7128bb1a9d773"
-    sha256 cellar: :any_skip_relocation, tahoe:         "3d47091076b0eafc3dcd8954a5c2d2197efcb9ad677a6c4d0024bb76c6cc8c1c"
-    sha256 cellar: :any_skip_relocation, sequoia:       "f2c1453f55dfa4deec70fa8c42d7bf0ba2da292ad5031104fca0a8b490134174"
-  end
-
   on_macos do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.4.2/alter-mcp-macos-arm64.tar.gz"
-      sha256 "15188058c246920e0bbd304700465120af286599570b22dad88c7af586e8c1ff"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.4.3/alter-mcp-macos-arm64.tar.gz"
+      sha256 "344b927a776cee06640e20ca6fcbf93412894d276626ed80eecece0988c05313"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.4.2/alter-mcp-macos-x64.tar.gz"
-      sha256 "1980c98f51b3ab3c92b3633da1264374ab43639531a5c390c8e7ec45ad7bac4c"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.4.3/alter-mcp-macos-x64.tar.gz"
+      sha256 "71833d4f2d65135030939d0a5d69d752e8020ed100160cfd59610acee3e9b67b"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.4.2/alter-mcp-linux-arm64.tar.gz"
-      sha256 "7fb28082821911b7a5da6f080fe3ca7b66a2ce8a5ba6e8cff3d30f6b3810e3da"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.4.3/alter-mcp-linux-arm64.tar.gz"
+      sha256 "2a28b210ab39ae4479b00b3badcc07a8a1216a87f80e45247aab640fb19f5e83"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.4.2/alter-mcp-linux-x64.tar.gz"
-      sha256 "025e3982fd827ddb585509b757ddbef0177f6842e4da7a36cb688092738d416b"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.4.3/alter-mcp-linux-x64.tar.gz"
+      sha256 "9bdde4fb77be222662dce1e766cca3ef7217ed06d92d4a6fb8de1e65e270480e"
     end
   end
 
