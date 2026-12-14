@@ -1,6 +1,6 @@
 cask "alter" do
-  version "2.13.6"
-  sha256 "0a84c5ded4bee7e320560ef6a82b66ca15490c4ab035a55ffd9f24bc3cb3c5a2"
+  version "2.14.0"
+  sha256 "f0fc1dd3de533a76922ae3ca4756e27dc3c66c766d43d6b843ca6e5120825a95"
 
   url "https://github.com/VISIALIS/alter/releases/download/v#{version}/Alter-#{version}-macOS-Notarized.dmg"
   name "Alter"
