@@ -5,23 +5,23 @@ class AlterMcp < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.22.0/alter-mcp-macos-arm64.tar.gz"
-      sha256 "9b76b3cc117f45678732c9e2f661203017b9b860e6e7ad18b86181cb351170a0"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.22.1/alter-mcp-macos-arm64.tar.gz"
+      sha256 "517b7fe5ca15360256a9357501b8bcc372f6c04af52312c02d43a17b8089bcec"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.22.0/alter-mcp-macos-x64.tar.gz"
-      sha256 "2a7726b5be647df6f45169c9fb3d41dac68feb03e79d05ff5d419e6f5aef07bc"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.22.1/alter-mcp-macos-x64.tar.gz"
+      sha256 "eba185ade597685c0a8c0175c00e5f31c3d53d5e31025cfe72dbb930dc8cc791"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.22.0/alter-mcp-linux-arm64.tar.gz"
-      sha256 "66d6998e90697d1d390ad67c7958fe120ff14b7f2ccbefb08eaea8fc671df490"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.22.1/alter-mcp-linux-arm64.tar.gz"
+      sha256 "9ad7bd94ed3516c7c8f2f3fed9a4a924b30417d3dad550dd9815bf40fcb9a228"
     end
     on_intel do
-      url "https://github.com/VISIALIS/alter/releases/download/v2.22.0/alter-mcp-linux-x64.tar.gz"
-      sha256 "afb40d4e9d1805e16f3d4ed192134eb78b11e7f999c7b117e3d8f7310b64de98"
+      url "https://github.com/VISIALIS/alter/releases/download/v2.22.1/alter-mcp-linux-x64.tar.gz"
+      sha256 "4a4f7de2c6de2a460366ea5cc29d88ba2e2b7f47a8525faceabd8436ff3e2cdf"
     end
   end
 
